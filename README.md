@@ -3,9 +3,9 @@ Project files for AI/ML Hackathon 2026
 
 ---
 
-The Jupyter Notebook files and requirements.txt are present in src/
-The Report is available in docx and pdf format in report/
-The Dataset used for training and testing is in Dataset/
+The Jupyter Notebook files and requirements.txt are present in src/ \
+The Report is available in docx and pdf format in report/ \
+The Dataset used for training and testing is in Dataset/ \
 
 ---
 
@@ -16,8 +16,8 @@ The Dataset used for training and testing is in Dataset/
 
 --- 
 
-Platform:
-Python 3.13.5
-macOS 15.8.3
+Platform: \
+Python 3.13.5 \
+macOS 15.8.3 \
 Microsoft Word 2024
 Vim
